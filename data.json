@@ -109,6 +109,66 @@
           "desc": ""
         }
       ]
+    },
+    "ertekteremtes": {
+      "name": "Értékteremtő folyamatok menedzsmentje",
+      "sem": 2,
+      "h": 285,
+      "code": "ERJE00MA06",
+      "credit": "6",
+      "owner": "Dr. Kalló Noémi",
+      "dept": "Folyamatmenedzsment Tanszék",
+      "eval": "Kollokvium",
+      "goal": "Az értékteremtési folyamatok vállalati és ellátásilánc-szintű formái, a termék- és szolgáltatás-előállítás és az anyagáramlás szerepe, folyamatszemlélet és folyamatfejlesztés.",
+      "tasks": [
+        {
+          "name": "I. ZH",
+          "max": "40",
+          "date": "2026-10-17",
+          "time": "11:00–11:30",
+          "form": "Vizsgaközponti (VK)"
+        },
+        {
+          "name": "Teszt",
+          "max": "20",
+          "date": "2026-11-14",
+          "time": "",
+          "form": "11. tanítási hét, nincs pótlás"
+        },
+        {
+          "name": "II. ZH",
+          "max": "40",
+          "date": "2026-12-12",
+          "time": "9:30–10:00",
+          "form": "Vizsgaközponti (VK)"
+        }
+      ],
+      "bonusMax": "10",
+      "zhMin": "40",
+      "totalMin": "60",
+      "retake": "",
+      "topics": [
+        "Érték, értékteremtés, értéklánc és ellátási lánc",
+        "Az értéklánc elsődleges és támogató tevékenységei",
+        "Folyamatok, folyamatszemlélet",
+        "Folyamatfejlesztés",
+        "Vevői érték és elégedettség, szolgáltatásminőség"
+      ],
+      "lit": [],
+      "study": [
+        {
+          "name": "I. ZH",
+          "url": "https://claude.ai/artifact/SzDytH3iLtuTJFJwE8WLL3",
+          "desc": "Jegyzet, előadás, számolás, próba-ZH."
+        },
+        {
+          "name": "II. ZH",
+          "url": "https://claude.ai/artifact/UGr6KnF95CdifwkNj4bFeF",
+          "desc": ""
+        }
+      ],
+      "docs": [],
+      "sylFile": null
     }
   },
   "meta": {

@@ -169,6 +169,77 @@
       ],
       "docs": [],
       "sylFile": null
+    },
+    "matstat": {
+      "name": "Matematikai-statisztikai elemzési módszerek",
+      "sem": 2,
+      "h": 345,
+      "code": "MAEK00MA06",
+      "credit": "6",
+      "owner": "Sándorné dr. habil Kriszt Éva",
+      "dept": "Kereskedelem és Logisztika Tanszék",
+      "eval": "Kollokvium",
+      "goal": "Gazdasági függvények elemzése és optimumok keresése, lineáris programozás Excel Solverrel, valamint adattisztítás, feltáró elemzés és hipotézisvizsgálat.",
+      "tasks": [
+        {
+          "name": "I. ZH",
+          "max": "30",
+          "date": "2026-11-07",
+          "time": "9:30–10:00",
+          "form": "Vizsgaközponti (VK)"
+        },
+        {
+          "name": "Beadandó",
+          "max": "40",
+          "date": "2026-12-06",
+          "time": "23:59",
+          "form": "Határidő: 12. tanítási hét, pótlás: 13. hét, javítható"
+        },
+        {
+          "name": "II. ZH",
+          "max": "30",
+          "date": "2026-12-19",
+          "time": "8:00–8:30",
+          "form": ""
+        }
+      ],
+      "bonusMax": "10",
+      "zhMin": "30",
+      "totalMin": "60",
+      "retake": "",
+      "topics": [
+        "Függvénytípusok és tulajdonságaik",
+        "Függvények ábrázolása GeoGebrával",
+        "Bevétel-, költség-, nyereség- és termékéletút-függvények",
+        "Optimumok meghatározása",
+        "Az optimalizálás és a lineáris programozás alapjai",
+        "LP-modellek építése és elemzése",
+        "LP-modellek megoldása Excel Solverrel",
+        "LP-feladattípusok és gyakorlati feladatok",
+        "Adattípusok, mérési szintek, adatmodellezés",
+        "Adattisztítás: duplikátumok, hiányzó értékek, reprodukálhatóság",
+        "Feltáró adatelemzés, eloszlások, kiugró értékek",
+        "Hipotézisvizsgálat: paraméteres és nemparaméteres próbák"
+      ],
+      "lit": [
+        "Thomas-féle kalkulus 1. (Typotex, 2008)",
+        "Kovács – Kovács: Modellek és megoldások – Bevezetés az operációkutatásba (2007)",
+        "Békés – Kézdi: Adatelemzés (Alinea, 2024)"
+      ],
+      "study": [
+        {
+          "name": "I. ZH",
+          "url": "https://claude.ai/artifact/CH8x6eVeiRAxBJtiFcDnnJ",
+          "desc": "Előadások, gyakorlás, próba-ZH."
+        },
+        {
+          "name": "II. ZH",
+          "url": "https://claude.ai/artifact/E5zkSa9Nc4M3VNMHxJ4i8W",
+          "desc": ""
+        }
+      ],
+      "docs": [],
+      "sylFile": null
     }
   },
   "meta": {

@@ -23,6 +23,13 @@
         "II. ZH": null
       },
       "bonus": 8.5
+    },
+    "marketingmenedzsment": {
+      "parts": {
+        "I. ZH": 49,
+        "II. ZH": 49
+      },
+      "bonus": 4
     }
   },
   "events": {
